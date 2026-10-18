@@ -1,5 +1,10 @@
-# Docs changed — 2026-10-17
+# Docs changed — 2026-10-18
 
-## Updated (1)
-- how-to-play/town-shields-and-raid-protection#Common Messages
+## Updated (6)
+- how-to-play/buy-usdquest
+- how-to-play/town-skins
+- how-to-play/bytefang-quest
+- critter-quest-guides/town-placement-and-relocation#Planning Errors
+- critter-quest-guides/gacha-wheels
+- brand-kit
 
