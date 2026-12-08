@@ -1,17 +1,48 @@
-# Docs changed — 2026-11-17
+# Docs changed — 2026-12-08
 
-## New (1)
-- critter-quest-guides/town-repair#Related
-
-## Updated (38)
-- how-to-play
+## Removed (83)
+- about/critters-lore
+- how-to-play/tldr
+- how-to-play/quick-start
 - how-to-play/select-your-town
 - how-to-play/place-town
 - how-to-play/populate-town
 - how-to-play/explore-and-clone-editions
 - how-to-play/mine-items
+- how-to-play/start-gathering
+- how-to-play/fight-monsters
+- how-to-play/fight-monsters/risks-and-rewards
+- how-to-play/fight-monsters/monsters-skills-and-attacks
+- how-to-play/fight-monsters/building-squads
+- how-to-play/fight-monsters/enter-battle
+- how-to-play/fight-monsters/battle-reports
+- how-to-play/fight-monsters/return-time
+- how-to-play/fight-monsters/battle-rewards-and-effects
 - how-to-play/interface
+- how-to-play/interface/1.-profile-management
+- how-to-play/interface/1.-profile-management/history
+- how-to-play/interface/1.-profile-management/resources
+- how-to-play/interface/1.-profile-management/tools
+- how-to-play/interface/1.-profile-management/pfp
+- how-to-play/interface/4.-resources-wallet
+- how-to-play/interface/4.-resources-wallet/swap
+- how-to-play/interface/4.-resources-wallet/deposit
+- how-to-play/interface/4.-resources-wallet/withdraw
+- how-to-play/interface/8.-rewards-system
+- how-to-play/interface/8.-rewards-system/beta-points-leaderboard
+- how-to-play/interface/8.-rewards-system/events-system
+- how-to-play/interface/11.-resource-search
+- how-to-play/interface/14.-critters-hub
+- how-to-play/interface/14.-critters-hub/manage-critters
+- how-to-play/interface/14.-critters-hub/manage-critters/edit-critters
+- how-to-play/interface/14.-critters-hub/manage-critters/edit-critters/promotions
+- how-to-play/interface/14.-critters-hub/manage-critters/edit-critters/level-up
+- how-to-play/interface/14.-critters-hub/gathering-dashboard
+- how-to-play/interface/14.-critters-hub/clone-dashboard
+- how-to-play/interface/14.-critters-hub/squads
+- how-to-play/town-shields-and-raid-protection
 - how-to-play/town-shields-and-raid-protection#Common Messages
+- how-to-play/raiding-and-pvp
 - how-to-play/beach-chests-and-lost-items
 - how-to-play/marketplace
 - how-to-play/migration-center
@@ -20,26 +51,37 @@
 - how-to-play/terron-quest
 - how-to-play/bytefang-quest
 - how-to-play/visiting-towns-and-brawls
-- cloned-editions
 - critter-quest-guides/resource-gathering
+- critter-quest-guides/town-placement-and-relocation
 - critter-quest-guides/town-placement-and-relocation#Planning Errors
+- critter-quest-guides/town-population-management
 - critter-quest-guides/town-population-management#Related
+- critter-quest-guides/tools-and-equipping
+- critter-quest-guides/tools-and-equipping#Tool Crafting Locations & Requirements
 - critter-quest-guides/tools-and-equipping#Socket System
+- critter-quest-guides/battle-equipment
+- critter-quest-guides/battle-equipment#Gacha Legendaries
+- critter-quest-guides/battle-equipment#Legendary Hats
+- critter-quest-guides/battle-equipment#Legendary Amulets
+- critter-quest-guides/battle-equipment#Set pieces
+- critter-quest-guides/battle-equipment#Hats (DEF, HP, some CC and CD)
 - critter-quest-guides/battle-equipment#Amulets (most flexible: ATK, DEF, HP, CC, CD)
+- critter-quest-guides/vouchers
 - critter-quest-guides/gacha-wheels
 - critter-quest-guides/town-repair
+- critter-quest-guides/town-repair#Related
 - critter-quest-guides/potions-and-titans-shield
+- critter-quest-guides/building-upgrade-costs
+- critter-quest-guides/building-upgrade-costs#Town Hall
+- critter-quest-guides/building-upgrade-costs#Walls
+- critter-quest-guides/building-upgrade-costs#Bank
+- critter-quest-guides/building-upgrade-costs#Muddy Anvil (Blacksmith)
+- critter-quest-guides/building-upgrade-costs#Mystic Mirror (Oracle)
+- critter-quest-guides/building-upgrade-costs#Bubbling Barrel (Alchemist)
+- critter-quest-guides/building-upgrade-costs#Gleaming Nest (Jeweler)
 - critter-quest-guides/building-upgrade-costs#Glowing COG (Ancient Tech Lab)
 - critter-quest-guides/fees-and-taxes
 - critter-quest-guides/tiles-and-land
 - critter-quest-guides/gems-and-socketing
 - critter-quest-guides/clone-minting
-- glossary
-- glossary#Gathering
-- glossary#Master Edition Critters
-- glossary#Mystic Mirror
-- glossary#Sockets
-- glossary#Swap
-- glossary#Token-Bound
-- glossary#Workshops
 
