@@ -1,6 +1,6 @@
-# Docs changed — 2026-12-12
+# Docs changed — 2026-12-13
 
-## Removed (12)
+## New (12)
 - https://critters.quest/faqs#What is a Master Edition NFT?
 - https://critters.quest/faqs#How many Master Edition NFTs are there?
 - https://critters.quest/faqs#What's the difference between OG and Standard Master Editions?
@@ -14,6 +14,3 @@
 - https://critters.quest/faqs#What happens if I don’t use all my 15 Clone mints?
 - https://critters.quest/item-guide
 
-## Fetch failures (2)
-- https://critters.quest/faqs - HTTP 522
-- https://critters.quest/item-guide - HTTP 522
